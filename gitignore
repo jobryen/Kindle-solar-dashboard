@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+preview-*.png
+demo-*.png
+!docs/demo-*.png
+config.ini
+token

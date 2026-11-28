@@ -1,0 +1,11 @@
+[Unit]
+Description=Kindle solar dashboard renderer (redraws on each new reading)
+After=network-online.target influxdb.service
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/kindle-dash/render.py --config /etc/kindle-dash/config.ini --loop 10
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
